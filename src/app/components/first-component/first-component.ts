@@ -4,8 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-first-component',
   imports: [],
   templateUrl: './first-component.html',
-  styleUrl: './first-component.css'
+  styleUrl: './first-component.css',
 })
-export class FirstComponent {
-
-}
+export class FirstComponent {}
