@@ -1,0 +1,9 @@
+.card_pessoa {
+  font-weight: bold;
+  color: #333;
+}
+
+ul {
+  list-style-position: inside;
+  padding: 0;
+}

@@ -1,0 +1,10 @@
+<ul>
+  @for(pessoa of pessoas; track pessoa.nome) {
+  <li class="card_pessoa">
+    {{ pessoa.nome }} - {{ pessoa.UF }}
+    <button (click)="showAge(pessoa)">Mostrar Idade.</button>
+  </li>
+
+  }
+</ul>
+<h2>{{ detalhes }}</h2>
