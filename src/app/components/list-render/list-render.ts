@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Pessoa } from '../../Interfaces/Pessoa';
+import { ListRenderService } from '../../services/list-render-service';
 
 @Component({
   selector: 'app-list-render',
@@ -8,11 +9,9 @@ import { Pessoa } from '../../Interfaces/Pessoa';
   styleUrl: './list-render.css',
 })
 export class ListRender {
-  detalhes: string = '';
+  constructor(private listRenderService: ListRenderService) {}
 
-  showAge(pessoa: Pessoa) {
-    this.detalhes = `${pessoa.nome} tem ${pessoa.idade} anos.`;
-  }
+  detalhes: string = '';
 
   pessoas: Pessoa[] = [
     { nome: 'Alex', idade: 25, UF: 'SP' },
@@ -26,4 +25,12 @@ export class ListRender {
     { nome: 'Rafael', idade: 31, UF: 'CE' },
     { nome: 'Juliana', idade: 26, UF: 'PE' },
   ];
+
+  showAge(pessoa: Pessoa) {
+    this.detalhes = this.listRenderService.showAge(pessoa);
+  }
+
+  removerPessoa(pessoa: Pessoa) {
+    this.pessoas = this.listRenderService.removerPessoa(pessoa, this.pessoas);
+  }
 }
