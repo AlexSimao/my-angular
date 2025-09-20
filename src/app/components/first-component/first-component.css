@@ -1,0 +1,17 @@
+.first-component {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  a {
+    padding: 4px 8px;
+    background-color: #ccc;
+    border-radius: 4px;
+  }
+
+  a:hover {
+    background-color: #aaa;
+  }
+}
