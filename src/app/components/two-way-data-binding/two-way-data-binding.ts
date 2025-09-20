@@ -1,0 +1,19 @@
+import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+
+@Component({
+  selector: 'app-two-way-data-binding',
+  imports: [FormsModule],
+  templateUrl: './two-way-data-binding.html',
+  styleUrl: './two-way-data-binding.css',
+})
+export class TwoWayDataBinding {
+  name: string = '';
+
+  onClick() {
+    this.name ='Nome alterado';
+    const dom = document.getElementById('name')
+    dom?.focus();
+  }
+
+}
