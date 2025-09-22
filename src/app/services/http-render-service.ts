@@ -20,4 +20,9 @@ export class HttpRenderService {
     const url = `${this.apiUrl}/${id}`;
     return this.http.get<User>(url);
   }
+
+  removeUser(id: number): Observable<void> {
+    const url = `${this.apiUrl}/${id}`;
+    return this.http.delete<void>(url);
+  }
 }

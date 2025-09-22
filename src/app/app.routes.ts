@@ -4,7 +4,7 @@ import { FirstComponent } from './components/first-component/first-component';
 import { Events } from './components/events/events';
 import { TwoWayDataBinding } from './components/two-way-data-binding/two-way-data-binding';
 import { HttpRender } from './components/http-render/http-render';
-import { ItemDetale } from './components/item-detale/item-detale';
+import { ItemDetail } from './components/item-detale/item-detail';
 
 export const routes: Routes = [
   // { path: '', component: FirstComponent },
@@ -12,5 +12,5 @@ export const routes: Routes = [
   { path: 'events', component: Events },
   { path: 'binding', component: TwoWayDataBinding },
   { path: 'http', component: HttpRender },
-  { path: 'http/:id', component: ItemDetale },
+  { path: 'http/:id', component: ItemDetail },
 ];
