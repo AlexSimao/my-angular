@@ -1,5 +1,7 @@
 <ul>
   @for(user of users(); track user.id) {
-  <li>{{ user.name }} - {{ user.email }}</li>
+  <li>
+    <a routerLink="/http/{{ user.id }}">{{ user.name }}</a>
+  </li>
   }
 </ul>

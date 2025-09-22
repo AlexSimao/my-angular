@@ -1,10 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { HttpRenderService } from '../../services/http-render-service';
 import { User } from '../../Interfaces/User';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-http-render',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './http-render.html',
   styleUrl: './http-render.css',
 })
